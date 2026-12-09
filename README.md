@@ -150,6 +150,7 @@ We try to include recent papers in time, which will be soon added in future revi
 * Multimodal Large Language Models Make Text-to-Image Generative Models Align Better. NeurIPS 2024, [[pdf]](https://openreview.net/pdf?id=IRXyPm9IPW)
 * Measuring Style Similarity in Diffusion Models. arXiv 2024, [[pdf]](https://arxiv.org/pdf/2404.01292)
 * T2I-CompBench++: An Enhanced and Comprehensive Benchmark for Compositional Text-to-Image Generation. TPAMI 2025, [[pdf]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10847875)
+* Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback. NeurIPS 2026, [[Paper]](https://arxiv.org/abs/2606.06113)
 * DreamBench++: A Human-Aligned Benchmark for Personalized Image Generation. ICLR 2025, [[pdf]](https://arxiv.org/pdf/2406.16855)
 * PAL: Sample-Efficient Personalized Reward Modeling for Pluralistic Alignment. ICLR 2025 [[pdf]](https://openreview.net/pdf?id=1kFDrYCuSu)
 * Video-Bench: Human-Aligned Video Generation Benchmark. CVPR 2025 [[pdf]](https://arxiv.org/pdf/2504.04907)
